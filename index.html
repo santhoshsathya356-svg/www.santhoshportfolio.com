@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santhosh | Software Engineer & Entrepreneur Portfolio</title>
+    <link rel="icon" href="smlimg.jpg" >
+    <meta name="description" content="Portfolio of Santhosh, an Aspiring Software Engineer and Emerging Entrepreneur. Specializing in Java, Python, and Software Testing.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas Effects -->
+    <div class="glow-bg"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-txt">SANTHOSH.M</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <button class="mobile-toggle" aria-label="Toggle navigation" id="mobile-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#contact" class="nav-link contact-btn-nav">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero-sec">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Internships & Collaborations</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Hello, I'm <span class="highlight-gold">Santhosh</span>
+                    </h1>
+                    
+                    <!-- Typing Animation Container -->
+                    <div class="typewriter-container">
+                        <span class="typewriter-prefix">I am a </span>
+                        <span class="typewriter-text" id="typewriter"></span>
+                        <span class="typewriter-cursor">|</span>
+                    </div>
+                    
+                    <p class="hero-intro">
+                        Passionate about technology, innovation, software development and entrepreneurship. Dedicated to continuous learning and creating impactful digital solutions.
+                    </p>
+                    
+                    <div class="hero-ctas">
+                        <a href="#about" class="btn btn-primary">
+                            <span>About Me</span>
+                            <i class="fa-solid fa-user-tie"></i>
+                        </a>
+                        <a href="#skills" class="btn btn-secondary">
+                            <span>My Skills</span>
+                            <i class="fa-solid fa-code"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Ping Me</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="profile-frame">
+                        <div class="profile-glow-ring"></div>
+                        <div class="profile-img-container">
+                            <img src="mypic.jpeg" alt="Santhosh Profile Picture" class="profile-img">
+                        </div>
+                        <div class="tech-tag tag-top-right">
+                            <i class="fa-brands fa-java text-gold"></i> <span>OOP</span>
+                        </div>
+                        <div class="tech-tag tag-bottom-left">
+                            <i class="fa-solid fa-lightbulb text-cyan"></i> <span>Startup</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="about-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title"><span class="title-glow">About</span> Me</h2>
+                    <p class="section-subtitle">The mind behind the code and the vision for the future</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-visual-card glass-card">
+                        <div class="visual-accent-glow"></div>
+                        <div class="card-interior">
+                            <i class="fa-solid fa-gears big-icon-floating"></i>
+                            <h3>Personal Mission</h3>
+                            <p class="mission-text">
+                                "To synthesize computer science fundamentals with entrepreneurial thinking, building software systems that improve operational efficiency and solve real-world problems."
+                            </p>
+                            <div class="status-tags">
+                                <span class="status-tag"><i class="fa-solid fa-graduation-cap"></i> Student</span>
+                                <span class="status-tag"><i class="fa-solid fa-bolt"></i> Innovator</span>
+                                <span class="status-tag"><i class="fa-solid fa-chart-line"></i> Builder</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-info-card glass-card">
+                        <div class="card-interior">
+                            <h3 class="card-heading-gold">My Journey & Ambitions</h3>
+                            <p class="bio-para">
+                                Enthusiastic computer science student who views programming not just as writing syntax, but as a primary tool for constructing solutions and scaling ideas. My focus is centered around **Object-Oriented Programming (OOP)**, developing a logical foundation that enables clean, modular architecture.
+                            </p>
+                            <p class="bio-para">
+                                With a dual passion for **technology innovation** and **entrepreneurship**,I am currently deepening my skills in software development. I am continuously exploring emerging tech stacks,testing frameworks, and business paradigms.
+                            </p>
+                            
+                            <div class="personal-details-grid">
+                                <div class="detail-item">
+                                    <span class="detail-label">Status</span>
+                                    <span class="detail-val">Fresher (Open to opportunities)</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Interests</span>
+                                    <span class="detail-val">Software Engineering, Business Strategy, QA</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Education Level</span>
+                                    <span class="detail-val">Bachelor of Engineering (B.E CSE)</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-val">santhoshsathya356@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Education Section -->
+        <section id="education" class="education-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Education & <span class="title-glow">Path</span></h2>
+                    <p class="section-subtitle">Academic foundations and future intellectual milestones</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Card: CS Degree -->
+                    <div class="timeline-item timeline-left scroll-reveal">
+                        <div class="timeline-dot-active"></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">2024 - 2028 </span>
+                            <h3>Bachelor of Engineering (B.E)</h3>
+                            <h4 class="highlight-cyan">Computer Science Engineering</h4>
+                            <p class="institution">Shree Venkateshwara Hi Tech Engineering College</p>
+                            <p class="timeline-desc">
+                                Core coursework includes Object-Oriented Programming, Data Structures, Algorithms, Software Engineering, and Database Management. Actively participating in technical forums and academic exploration.
+                            </p>
+                            <div class="card-accent-border cyan-gradient"></div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card: Future Placeholder Certifications -->
+                    <div class="timeline-item timeline-right scroll-reveal">
+                        <div class="timeline-dot-placeholder"></div>
+                        <div class="timeline-card glass-card placeholder-card">
+                            <div class="placeholder-overlay">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Future Milestones</span>
+                            </div>
+                            <span class="timeline-date">Upcoming</span>
+                            <h3>Professional Certifications</h3>
+                            <h4 class="highlight-gold">Cloud, OOP, & Testing Systems</h4>
+                            <p class="institution">Industry Standard Bodies</p>
+                            <p class="timeline-desc">
+                                Targeting certifications in Oracle Certified Associate (Java SE), AWS Cloud Practitioner, and ISTQB Software Testing Foundation.
+                            </p>
+                            <div class="card-accent-border gold-gradient"></div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card: Future Placeholder Awards -->
+                    <div class="timeline-item timeline-left scroll-reveal">
+                        <div class="timeline-dot-placeholder"></div>
+                        <div class="timeline-card glass-card placeholder-card">
+                            <div class="placeholder-overlay">
+                                <i class="fa-solid fa-award"></i>
+                                <span>Future Achievements</span>
+                            </div>
+                            <span class="timeline-date">Upcoming</span>
+                            <h3>Innovations & Hackathons</h3>
+                            <h4 class="highlight-cyan">Engineering & Business Awards</h4>
+                            <p class="institution">Intercollegiate & Industry Competitions</p>
+                            <p class="timeline-desc">
+                                Preparing to participate in national hackathons and developer challenges to build real-time project solutions.
+                            </p>
+                            <div class="card-accent-border cyan-gradient"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills Section -->
+        <section id="skills" class="skills-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Technical <span class="title-glow">Skills</span> & Strengths</h2>
+                    <p class="section-subtitle">Core capabilities and technologies I practice daily</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <!-- Skill Card: Java -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-icon-box java-glow">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <h3>Java</h3>
+                        <p class="skill-desc">Understanding of Object-Oriented Principles, writing clean algorithms, classes, interfaces, inheritance, and exception handling.</p>
+                        
+                        <div class="skill-progress-wrapper">
+                            <div class="skill-progress-info">
+                                <span>Foundational Master</span>
+                                <span class="skill-percent" data-target="80">0%</span>
+                            </div>
+                            <div class="skill-progress-bar">
+                                <div class="skill-progress-fill" style="width: 0%;" data-percent="80"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card: Python -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-icon-box python-glow">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <h3>Python</h3>
+                        <p class="skill-desc">Familiarity with writing scripts, automation utilities, working with standard libraries, and rapid logic prototyping.</p>
+                        
+                        <div class="skill-progress-wrapper">
+                            <div class="skill-progress-info">
+                                <span>Functional Competence</span>
+                                <span class="skill-percent" data-target="65">0%</span>
+                            </div>
+                            <div class="skill-progress-bar">
+                                <div class="skill-progress-fill" style="width: 0%;" data-percent="65"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card: Software Testing -->
+                    <div class="skill-card glass-card scroll-reveal">
+                        <div class="skill-icon-box test-glow">
+                            <i class="fa-solid fa-bug-slash"></i>
+                        </div>
+                        <h3>Software Testing</h3>
+                        <p class="skill-desc">Skilled in manual testing, designing structural test cases, understanding QA methodologies, defect lifecycle, and reports.</p>
+                        
+                        <div class="skill-progress-wrapper">
+                            <div class="skill-progress-info">
+                                <span>Quality Assurance Basics</span>
+                                <span class="skill-percent" data-target="75">0%</span>
+                            </div>
+                            <div class="skill-progress-bar">
+                                <div class="skill-progress-fill" style="width: 0%;" data-percent="75"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Core Strengths Sub-Grid -->
+                <div class="strengths-wrapper">
+                    <h3 class="strengths-title">Core Competencies</h3>
+                    <div class="strengths-grid">
+                        <div class="strength-tag glass-card">
+                            <i class="fa-solid fa-sitemap text-gold"></i>
+                            <span>Object-Oriented Programming</span>
+                        </div>
+                        <div class="strength-tag glass-card">
+                            <i class="fa-solid fa-puzzle-piece text-cyan"></i>
+                            <span>Problem Solving</span>
+                        </div>
+                        <div class="strength-tag glass-card">
+                            <i class="fa-solid fa-brain text-gold"></i>
+                            <span>Logical Thinking</span>
+                        </div>
+                        <div class="strength-tag glass-card">
+                            <i class="fa-solid fa-rotate text-cyan"></i>
+                            <span>Continuous Learning</span>
+                        </div>
+                        <div class="strength-tag glass-card">
+                            <i class="fa-solid fa-compass text-gold"></i>
+                            <span>Technology Exploration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Services Section -->
+        <section id="services" class="services-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Professional <span class="title-glow">Services</span></h2>
+                    <p class="section-subtitle">Value I can add to development teams and tech businesses</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="services-grid">
+                    
+                    <!-- Service 1: Java Application Development -->
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-glow-border"></div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-cubes"></i>
+                            </div>
+                            <h3>Java Application Development</h3>
+                            <p>
+                                Engineering robust desktop or backend Java solutions centered on SOLID design principles. Creating maintainable, scalable, and fully documented object-oriented architectures.
+                            </p>
+                            <ul class="service-bullets">
+                                <li><i class="fa-solid fa-check text-gold"></i> OOP Architecture Design</li>
+                                <li><i class="fa-solid fa-check text-gold"></i> Clean and Readable Codebases</li>
+                                <li><i class="fa-solid fa-check text-gold"></i> Scalable Desktop Utilities</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Software Testing -->
+                    <div class="service-card glass-card scroll-reveal">
+                        <div class="service-glow-border"></div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-vial"></i>
+                            </div>
+                            <h3>Software Testing & QA</h3>
+                            <p>
+                                Comprehensive manual, functional, and user acceptance testing routines to identify application flaws before they impact users. Crafting structured test parameters.
+                            </p>
+                            <ul class="service-bullets">
+                                <li><i class="fa-solid fa-check text-cyan"></i> Functional & Manual Audits</li>
+                                <li><i class="fa-solid fa-check text-cyan"></i> Test Case Design & Scenarios</li>
+                                <li><i class="fa-solid fa-check text-cyan"></i> Detailed Defect Reporting</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Future Projects Section -->
+        <section id="projects" class="projects-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Portfolio & <span class="title-glow">Innovations</span></h2>
+                    <p class="section-subtitle">Active learning sandbox and upcoming software projects</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="projects-wrapper glass-card">
+                    <div class="projects-overlay-glow"></div>
+                    <div class="projects-inner-content text-center">
+                        <div class="coming-soon-spinner">
+                            <div class="spinner-circle"></div>
+                            <i class="fa-solid fa-terminal center-terminal"></i>
+                        </div>
+                        <h3 class="coming-soon-title">Projects Coming Soon</h3>
+                        <p class="coming-soon-desc">
+                            I am actively building my technical expertise and working on innovative projects that will be showcased here soon. Stay tuned for upcoming software development and technology solutions.
+                        </p>
+                        
+                        <!-- Futuristic Micro dashboard of ongoing learning -->
+                        <div class="sandbox-dashboard">
+                            <h4>Sandbox & Ongoing Studies</h4>
+                            <div class="dashboard-grid">
+                                <div class="dash-item">
+                                    <span class="dash-label">Topic</span>
+                                    <span class="dash-val highlight-gold">Java OOP Design Patterns</span>
+                                </div>
+                                <div class="dash-item">
+                                    <span class="dash-label">Current Task</span>
+                                    <span class="dash-val">Refining Inheritance Models</span>
+                                </div>
+                                <div class="dash-item">
+                                    <span class="dash-label">Testing Sandbox</span>
+                                    <span class="dash-val highlight-cyan">Unit Testing with Mock Scenarios</span>
+                                </div>
+                                <div class="dash-item">
+                                    <span class="dash-label">Target Release</span>
+                                    <span class="dash-val">Q3 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Vision & Goals Section -->
+        <section id="vision" class="vision-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Strategic <span class="title-glow">Vision</span></h2>
+                    <p class="section-subtitle">My architectural blueprint for technology, career, and business growth</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="vision-cards-grid">
+                    
+                    <!-- Vision Card 1: SE Vision -->
+                    <div class="vision-card glass-card scroll-reveal">
+                        <div class="vision-badge cyan-bg">
+                            <i class="fa-solid fa-code-commit"></i>
+                        </div>
+                        <h3>Software Engineering Vision</h3>
+                        <p class="vision-text">
+                            Aiming to engineer software products that are visually pristine, highly functional, and structurally robust. Focused on implementing scalable code, optimizing system workflows, and maintaining defect-free code architectures.
+                        </p>
+                    </div>
+
+                    <!-- Vision Card 2: Entrepreneurial Vision -->
+                    <div class="vision-card glass-card scroll-reveal">
+                        <div class="vision-badge gold-bg">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <h3>Entrepreneurial Vision</h3>
+                        <p class="vision-text">
+                            Aspiring to identify system inefficiencies in local and global markets, conceptualizing software-as-a-service (SaaS) or tech-driven product solutions that convert high-quality code into measurable financial and community value.
+                        </p>
+                    </div>
+
+                    <!-- Vision Card 3: Learning Vision -->
+                    <div class="vision-card glass-card scroll-reveal">
+                        <div class="vision-badge purple-bg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Continuous Learning Vision</h3>
+                        <p class="vision-text">
+                            Commitment to regular technical adaptation. Consistently exploring advanced language layers, testing methodologies, DevOps integration, and business management paradigms to stay ahead in a fast-paced market.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact Section -->
+        <section id="contact" class="contact-sec section-padding">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Start a <span class="title-glow">Collaboration</span></h2>
+                    <p class="section-subtitle">Let's connect, collaborate, and build something meaningful together.</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Panel -->
+                    <div class="contact-info-panel glass-card scroll-reveal">
+                        <div class="info-content-wrapper">
+                            <h3>Let's Network</h3>
+                            <p class="info-intro-text">
+                                Whether you are a recruiter looking for a passionate developer, an engineer seeking a peer-to-peer collaborator, or an entrepreneur exploring new technology ideas, my inbox is always open.
+                            </p>
+                            
+                            <div class="contact-quick-links">
+                                <div class="quick-link-card">
+                                    <div class="icon-wrap gold-bg">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </div>
+                                    <div class="quick-text">
+                                        <h4>Direct Email</h4>
+                                        <a href="mailto:santhoshsathya356@gmail.com" class="quick-anchor">santhoshsathya356@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="quick-link-card">
+                                    <div class="icon-wrap cyan-bg">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </div>
+                                    <div class="quick-text">
+                                        <h4>LinkedIn</h4>
+                                        <a href="http://www.linkedin.com/in/santhosh-sathya-8868b1330" target="_blank" rel="noopener" class="quick-anchor">www.linkedin.com/in/santhosh-sathya-8868b1330</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="social-incentive">
+                                <p><i class="fa-solid fa-reply-all text-gold"></i> Typical response time: <strong>Within 24 Hours</strong></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card glass-card scroll-reveal">
+                        <form id="portfolio-contact-form" class="contact-form" action="#" method="POST" novalidate>
+                            <input type="hidden" name="access_key" id="web3forms-access-key" value="YOUR_ACCESS_KEY_HERE">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name <span class="required">*</span></label>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                    <span class="error-msg" id="name-error">Name is required</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Your Email <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                    <span class="error-msg" id="email-error">Enter a valid email address</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" placeholder="Project Collaboration, Internship Request, etc.">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="message">Message <span class="required">*</span></label>
+                                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                                    <span class="error-msg" id="message-error">Message cannot be empty</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block submit-btn" id="submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-sec">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">SANTHOSH.M<span class="logo-dot"></span></a>
+                    <p class="footer-bio">Aspiring Software Engineer & Emerging Entrepreneur. Crafting clean software solutions and exploring market-ready innovations.</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <div class="footer-links">
+                        <a href="#hero">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#education">Education</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#services">Services</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#vision">Vision</a>
+                    </div>
+                </div>
+
+                <div class="footer-socials">
+                    <h4>Connect</h4>
+                    <div class="footer-social-icons">
+                        <a href="mailto:santhoshsathya356@gmail.com" class="social-icon" aria-label="Email Address">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="http://www.linkedin.com/in/santhosh-sathya-8868b1330" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <span class="footer-email-txt">santhoshsathya356@gmail.com</span>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Santhosh.M All rights reserved. Created with a focus on future technology and design elegance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="success-dialog glass-card">
+            <div class="modal-glow"></div>
+            <div class="modal-body text-center">
+                <div class="success-icon-wrap">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3>Transmission Sent!</h3>
+                <p>Thank you for reaching out. Your message has been routed to Santhosh. You will receive a response within 24 hours.</p>
+                <button class="btn btn-primary" id="close-modal-btn">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div class="modal-overlay" id="error-modal">
+        <div class="success-dialog glass-card error-dialog-theme">
+            <div class="modal-glow error-glow"></div>
+            <div class="modal-body text-center">
+                <div class="success-icon-wrap error-icon-wrap">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+                <h3 id="error-modal-title">Transmission Failed</h3>
+                <p id="error-modal-message">Oops! Something went wrong while sending your message. Please try again later.</p>
+                <button class="btn btn-primary" id="close-error-modal-btn">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
